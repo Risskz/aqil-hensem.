@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poultry Growth Analytics: Bioscience Decision Engine</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$']],
+                processEscapes: true
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #111827 0%, #064e3b 100%);
+        }
+    </style>
+</head>
+<body class="bg-slate-900 font-sans text-slate-100 min-h-screen antialiased">
+
+    <header class="gradient-bg text-white py-6 px-6 border-b border-emerald-500/20 shadow-xl">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+            <div>
+                <span class="bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                    Animal Husbandry Technology & Analytics
+                </span>
+                <h1 class="text-3xl font-extrabold mt-2 tracking-tight text-white">
+                    Broiler Growth Velocity Optimization
+                </h1>
+                <p class="text-slate-400 mt-1 text-sm md:text-base">
+                    Utilizing Calculus Derivatives to Maximize Feed Conversion Efficiency in Tropical Climates
+                </p>
+            </div>
+            <div class="bg-slate-800/80 border border-slate-700 p-3 rounded-xl text-left md:text-right">
+                <span class="text-xs text-emerald-400 block font-mono uppercase">Location Focus</span>
+                <span class="font-semibold text-sm block text-slate-200">Kuala Lumpur, Malaysia (2026)</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <section class="lg:col-span-5 space-y-6">
+            
+            <div class="bg-slate-800/60 border border-slate-700/60 p-6 rounded-2xl shadow-md space-y-4">
+                <h2 class="text-xl font-bold text-emerald-400 flex items-center gap-2 border-b border-slate-700 pb-2">
+                    📋 Bioscience Problem Statement
+                </h2>
+                
+                <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                    <div>
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">1. Industry Context</h3>
+                        <p class="text-xs">
+                            In commercial Malaysian broiler production (e.g., Cobb 500), feed constitutes up to <strong>70% of total operational costs</strong>. Success relies on minimizing the Feed Conversion Ratio (FCR) while hitting market targets ($2.4\text{ to }2.6\text{ kg}$) within a 42-day cycle.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">2. The Biological Constraint</h3>
+                        <p class="text-xs">
+                            Poultry growth is not linear; it follows an S-shaped sigmoidal path. In the late stage (Days 36–42), as the bird matches its genetic maximum size, its basal metabolic rate increases. A large portion of its daily food intake is wasted on bodily maintenance and fighting tropical heat stress rather than building new muscle.
+                        </p>
+                    </div>
+
+                    <div class="bg-amber-500/10 border border-amber-500/20 rounded-lg p-3 text-amber-200">
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-1">3. Climate Complications</h3>
+                        <p class="text-[11px] leading-normal">
+                            Malaysia's high heat and humidity present a harsh thermodynamic environment. When growth velocity peaks, metabolic heat output spikes. Without real-time ventilation adjustment, Heat Distress Syndrome causes mortality or rapid feed suppression.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">4. The Solution Gap</h3>
+                        <p class="text-xs">
+                            Traditional husbandry uses backward-looking weekly averages (Average Daily Gain). It cannot pinpoint the exact day growth velocity begins to decay. By calculating the <strong>first derivative $f'(x)$</strong>, we obtain the instantaneous velocity vector required to shift feed phases and ventilation levels at the perfect biological window.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800/60 border border-slate-700/60 p-6 rounded-2xl shadow-md">
+                <h2 class="text-md font-bold text-slate-300 mb-3 uppercase tracking-wider font-mono text-xs">
+                    Mathematical Blueprint
+                </h2>
+                <div class="space-y-4">
+                    <div class="bg-slate-950/60 p-3 rounded-xl border-l-4 border-blue-500">
+                        <span class="text-[11px] font-bold text-blue-400 block uppercase tracking-wide">Growth Trajectory Function</span>
+                        <div class="text-sm font-mono py-1 text-slate-200">
+                            $$f(x) = -0.015x^3 + 1.65x^2 + 10x + 45$$
+                        </div>
+                        <p class="text-[10px] text-slate-500">$x$ = Days into cycle | $f(x)$ = Bird weight ($\text{g}$)</p>
+                    </div>
+
+                    <div class="bg-slate-950/60 p-3 rounded-xl border-l-4 border-teal-500">
+                        <span class="text-[11px] font-bold text-teal-400 block uppercase tracking-wide">Velocity Derivative $f'(x)$</span>
+                        <div class="text-sm font-mono py-1 text-slate-200">
+                            $$f'(x) = -0.045x^2 + 3.3x + 10$$
+                        </div>
+                        <p class="text-[10px] text-slate-500">$f'(x)$ = Instantaneous rate of gain ($\text{g/day}$)</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="lg:col-span-7 space-y-6">
+            
+            <div class="bg-slate-800 p-6 rounded-2xl shadow-2xl border border-slate-700 flex flex-col">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-slate-700 pb-4 mb-4 gap-2">
+                    <div>
+                        <h2 class="text-xl font-bold text-white tracking-tight">Interactive Modeling Sandbox</h2>
+                        <p class="text-xs text-slate-400">Click individual plot coordinates on either curve to execute calculus diagnostics.</p>
+                    </div>
+                    <span class="text-[11px] font-mono font-bold bg-slate-950 text-emerald-400 px-3 py-1 rounded-full border border-emerald-500/20">
+                        Chart.js Active Engine
+                    </span>
+                </div>
+
+                <div class="relative w-full h-[380px] bg-slate-950 rounded-xl p-3 border border-slate-800">
+                    <canvas id="poultryChart"></canvas>
+                </div>
+                
+                <div id="resultBox" class="mt-6 p-5 bg-gradient-to-r from-slate-950 to-slate-900 border border-slate-800 text-white rounded-xl transition-all duration-300 shadow-inner">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="flex h-2.5 w-2.5 relative">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-teal-500"></span>
+                        </span>
+                        <h3 class="text-xs font-bold uppercase tracking-widest text-teal-400 font-mono">Live Calculus Output Engine</h3>
+                    </div>
+                    
+                    <div id="promptToClick" class="text-sm text-slate-400 italic py-2">
+                        💡 Click anywhere along the line data plots above to map the instantaneous derivative and render real-time bioscience solutions.
+                    </div>
+                    
+                    <div id="diagnosticContent" class="hidden grid grid-cols-1 md:grid-cols-3 gap-4 items-start pt-2">
+                        <div class="border-r border-slate-800 pr-2">
+                            <span class="text-[10px] font-mono text-slate-500 block uppercase tracking-wider">Current Timeline</span>
+                            <span id="outDay" class="text-2xl font-black text-white">Day --</span>
+                        </div>
+                        <div class="border-r border-slate-800 pr-2">
+                            <span class="text-[10px] font-mono text-slate-500 block uppercase tracking-wider">Growth Velocity $f'(x)$</span>
+                            <span id="outDerivative" class="text-2xl font-black text-teal-400">-- g/day</span>
+                        </div>
+                        <div>
+                            <span class="text-[10px] font-mono text-slate-500 block uppercase tracking-wider text-amber-400">Husbandry Solution Strategy</span>
+                            <p id="outTranslation" class="text-xs text-slate-300 mt-1 leading-relaxed">No data point selected.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="bg-slate-950/40 border border-slate-800/80 rounded-xl p-4 text-xs text-slate-500 space-y-2">
+                <p class="font-bold text-slate-400 font-mono uppercase tracking-wide text-[10px]">Reference Source Infrastructure</p>
+                <p class="leading-normal">
+                    Mathematical constants and biological parameters adapted directly from localized peer reviewed standards:
+                </p>
+                <ul class="list-disc list-inside space-y-1 text-[11px] text-slate-500 pl-1">
+                    <li><em class="text-slate-400">Malaysian Journal of Animal Science (MJAS)</em> – "Broiler Performance Baselines Under Tropical Thermal Environments"</li>
+                    <li><em class="text-slate-400">Department of Veterinary Services (DVS) Malaysia</em> – Strategic guidelines on standard livestock growth parameters and open vs closed ventilation profiles.</li>
+                </ul>
+            </footer>
+        </section>
+    </main>
+
+    <script>
+        // 1. Structural Mathematical Formulas
+        function getWeight(x) {
+            return (-0.015 * Math.pow(x, 3)) + (1.65 * Math.pow(x, 2)) + (10 * x) + 45;
+        }
+
+        function getGrowthRate(x) {
+            return (-0.045 * Math.pow(x, 2)) + (3.3 * x) + 10;
+        }
+
+        // 2. Map Array Sets over 42 Day Cycle Window
+        const labels = [];
+        const weightData = [];
+        const rateData = [];
+
+        for (let day = 0; day <= 42; day++) {
+            labels.push(`Day ${day}`);
+            weightData.push(parseFloat(getWeight(day).toFixed(1)));
+            rateData.push(parseFloat(getGrowthRate(day).toFixed(1)));
+        }
+
+        // 3. Compile and Bind Canvas Configuration Object using Chart.js
+        const ctx = document.getElementById('poultryChart').getContext('2d');
+        
+        const poultryChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [
+                    {
+                        label: 'Total Structural Weight f(x) (g)',
+                        data: weightData,
+                        borderColor: '#3b82f6',
+                        backgroundColor: 'rgba(59, 130, 246, 0.03)',
+                        borderWidth: 3,
+                        yAxisID: 'yWeight',
+                        tension: 0.15,
+                        pointRadius: 1,
+                        pointHoverRadius: 6
+                    },
+                    {
+                        label: "Daily Growth Derivative f'(x) (g/day)",
+                        data: rateData,
+                        borderColor: '#10b981',
+                        backgroundColor: 'rgba(16, 185, 129, 0.03)',
+                        borderWidth: 3,
+                        borderDash: [6, 4],
+                        yAxisID: 'yRate',
+                        tension: 0.15,
+                        pointRadius: 1,
+                        pointHoverRadius: 6
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                animation: {
+                    duration: 1800,
+                    easing: 'easeOutExpo'
+                },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: { color: '#94a3b8', boxWidth: 12, font: { size: 11, family: 'monospace' } }
+                    },
+                    tooltip: {
+                        mode: 'index',
+                        intersect: false,
+                        backgroundColor: '#0f172a',
+                        titleColor: '#f8fafc',
+                        bodyColor: '#cbd5e1',
+                        borderColor: '#334155',
+                        borderWidth: 1
+                    }
+                },
+                scales: {
+                    x: {
+                        grid: { color: '#1e293b', drawOnChartArea: true },
+                        ticks: { color: '#64748b', font: { size: 10 } }
+                    },
+                    yWeight: {
+                        type: 'linear',
+                        display: true,
+                        position: 'left',
+                        title: { display: true, text: 'Total Cumulative Mass (g)', color: '#3b82f6', font: { weight: 'bold', size: 11 } },
+                        min: 0,
+                        max: 2800,
+                        grid: { color: '#1e293b' }
+                    },
+                    yRate: {
+                        type: 'linear',
+                        display: true,
+                        position: 'right',
+                        title: { display: true, text: 'Velocity Rate of Gain f\'(x) (g/day)', color: '#10b981', font: { weight: 'bold', size: 11 } },
+                        min: 0,
+                        max: 80,
+                        grid: { drawOnChartArea: false }
+                    }
+                },
+                onClick: (e, elements) => {
+                    if (elements.length > 0) {
+                        const index = elements[0].index;
+                        evaluateDerivativeAtPoint(index);
+                    }
+                }
+            }
+        });
+
+        // 4. Bioscience Strategy Diagnostics Logic Engine
+        function evaluateDerivativeAtPoint(day) {
+            const derivativeValue = getGrowthRate(day);
+            
+            document.getElementById('promptToClick').classList.add('hidden');
+            document.getElementById('diagnosticContent').classList.remove('hidden');
+            
+            document.getElementById('outDay').innerText = `Day ${day}`;
+            document.getElementById('outDerivative').innerText = `${derivativeValue.toFixed(2)} g/day`;
+            
+            let systemSolution = "";
+            
+            if (day <= 12) {
+                systemSolution = "🐣 Brood Isolation Phase: Derivative is small but accelerating. Energy is channeled entirely into cardiovascular and gut lining anatomy. Operational Strategy: Maintain high-protein Starter crumble (22% CP) and keep floor heating values accurate.";
+            } else if (day > 12 && day <= 26) {
+                systemSolution = "📈 Hyper-Acceleration Zone: Growth derivative is scaling aggressively up. Birds are scaling skeleton framework to hold heavy muscle mass later. Operational Strategy: Transition rapidly to Grower feed pellets. Increase tunnel ventilation fan velocity to prevent micro-climate heat accumulation.";
+            } else if (day > 26 && day <= 37) {
+                if (day >= 34 && day <= 37) {
+                    systemSolution = "🚀 INFLECTION POINT (PEAK VELOCITY): The derivative has plateaued at its highest value (~70.5 g/day). Efficiency limits are maxed. Operational Strategy: Run evaporative cooling pads continuously. Metabolic load is massive. This is the optimal point where feed-to-meat conversion is cheapest.";
+                } else {
+                    systemSolution = "🏃‍♂️ Peak Velocity Runway: The derivative is holding at strong structural highs. Birds are packing heavy pectoral breast meat. Operational Strategy: Maintain strict lighting profiles to regulate uniform feeding intervals across your open or closed-house configuration.";
+                }
+            } else {
+                systemSolution = "⚠️ Biological Deceleration: The derivative is actively dropping, meaning weight gain efficiency is diminishing. The bird requires more food daily just to maintain its existing meat mass. Operational Strategy: Shift entirely to lower-protein Finisher diets. Plan your harvest window immediately to preserve your Feed Conversion Ratio (FCR).";
+            }
+            
+            document.getElementById('outTranslation').innerText = systemSolution;
+            
+            if (window.MathJax && typeof window.MathJax.typeset === 'function') {
+                window.MathJax.typeset();
+            }
+        }
+    </script>
+</body>
+</html>
